@@ -1,8 +1,10 @@
-# Data Penjualan
+<img src="docs/gambar/kepala.png" width="100%" alt="Data Penjualan, dasbor satu halaman untuk data transaksi">
 
-Dasbor satu halaman untuk membaca data transaksi penjualan: ringkasan per kategori, grafik per tahun, dan tabel yang bisa dicari. Dibuat dengan Vue 3.
+Dasbor satu halaman untuk membaca data transaksi penjualan: ringkasan per kategori, grafik per tahun, dan tabel yang bisa dicari.
 
-![Tampilan dasbor data penjualan](docs/gambar/tampilan.png)
+## Tampilan
+
+<img src="docs/gambar/tampilan.png" width="100%" alt="Halaman lengkap dasbor Data Penjualan">
 
 ## Fitur
 
