@@ -1,0 +1,2042 @@
+[
+ {
+  "ID": 1,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 9000,
+    "Total": 36000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "02-11-2023"
+  }
+ },
+ {
+  "ID": 2,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 150000,
+    "Total": 150000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "05-06-2025"
+  }
+ },
+ {
+  "ID": 3,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 850000,
+    "Total": 2550000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "03-04-2025"
+  }
+ },
+ {
+  "ID": 4,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 150000,
+    "Total": 600000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "23-12-2021"
+  }
+ },
+ {
+  "ID": 5,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 850000,
+    "Total": 850000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "20-10-2023"
+  }
+ },
+ {
+  "ID": 6,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 1200000,
+    "Total": 6000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "08-07-2025"
+  }
+ },
+ {
+  "ID": 7,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 150000,
+    "Total": 750000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "22-10-2021"
+  }
+ },
+ {
+  "ID": 8,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 430000,
+    "Total": 2150000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "18-10-2022"
+  }
+ },
+ {
+  "ID": 9,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 9000,
+    "Total": 27000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "11-05-2024"
+  }
+ },
+ {
+  "ID": 10,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 18000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "07-07-2023"
+  }
+ },
+ {
+  "ID": 11,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 150000,
+    "Total": 450000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "08-01-2025"
+  }
+ },
+ {
+  "ID": 12,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 45000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "23-06-2023"
+  }
+ },
+ {
+  "ID": 13,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 45000,
+    "Total": 225000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "28-08-2021"
+  }
+ },
+ {
+  "ID": 14,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 7500000,
+    "Total": 22500000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "21-12-2023"
+  }
+ },
+ {
+  "ID": 15,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 45000,
+    "Total": 90000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "22-06-2025"
+  }
+ },
+ {
+  "ID": 16,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 7500000,
+    "Total": 7500000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "19-04-2021"
+  }
+ },
+ {
+  "ID": 17,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 7500000,
+    "Total": 15000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "07-08-2022"
+  }
+ },
+ {
+  "ID": 18,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 430000,
+    "Total": 1720000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "03-11-2024"
+  }
+ },
+ {
+  "ID": 19,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 6000,
+    "Total": 12000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "10-07-2023"
+  }
+ },
+ {
+  "ID": 20,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 18000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "23-10-2022"
+  }
+ },
+ {
+  "ID": 21,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 9000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "24-05-2023"
+  }
+ },
+ {
+  "ID": 22,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 150000,
+    "Total": 750000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "13-08-2024"
+  }
+ },
+ {
+  "ID": 23,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 9000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "04-12-2024"
+  }
+ },
+ {
+  "ID": 24,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 430000,
+    "Total": 860000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "16-03-2025"
+  }
+ },
+ {
+  "ID": 25,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 45000,
+    "Total": 90000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "09-01-2025"
+  }
+ },
+ {
+  "ID": 26,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 7500000,
+    "Total": 37500000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "06-10-2022"
+  }
+ },
+ {
+  "ID": 27,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 1200000,
+    "Total": 2400000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "08-11-2025"
+  }
+ },
+ {
+  "ID": 28,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 6000,
+    "Total": 24000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "03-02-2025"
+  }
+ },
+ {
+  "ID": 29,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 150000,
+    "Total": 300000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "09-11-2022"
+  }
+ },
+ {
+  "ID": 30,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 9000,
+    "Total": 36000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "08-08-2024"
+  }
+ },
+ {
+  "ID": 31,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 430000,
+    "Total": 1720000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "13-02-2025"
+  }
+ },
+ {
+  "ID": 32,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 7500000,
+    "Total": 22500000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "12-03-2025"
+  }
+ },
+ {
+  "ID": 33,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 275000,
+    "Total": 1100000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "24-12-2025"
+  }
+ },
+ {
+  "ID": 34,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 9000,
+    "Total": 36000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "24-12-2021"
+  }
+ },
+ {
+  "ID": 35,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 850000,
+    "Total": 2550000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "07-01-2021"
+  }
+ },
+ {
+  "ID": 36,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 850000,
+    "Total": 3400000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "08-01-2025"
+  }
+ },
+ {
+  "ID": 37,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 6000,
+    "Total": 6000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "19-05-2024"
+  }
+ },
+ {
+  "ID": 38,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 430000,
+    "Total": 2150000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "26-09-2024"
+  }
+ },
+ {
+  "ID": 39,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 7500000,
+    "Total": 37500000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "23-12-2024"
+  }
+ },
+ {
+  "ID": 40,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 1200000,
+    "Total": 1200000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "05-01-2022"
+  }
+ },
+ {
+  "ID": 41,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 850000,
+    "Total": 4250000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "04-07-2022"
+  }
+ },
+ {
+  "ID": 42,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 1200000,
+    "Total": 6000000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "11-08-2022"
+  }
+ },
+ {
+  "ID": 43,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 150000,
+    "Total": 600000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "12-04-2024"
+  }
+ },
+ {
+  "ID": 44,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 850000,
+    "Total": 4250000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "04-09-2023"
+  }
+ },
+ {
+  "ID": 45,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 850000,
+    "Total": 1700000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "16-07-2022"
+  }
+ },
+ {
+  "ID": 46,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 7500000,
+    "Total": 15000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "27-01-2023"
+  }
+ },
+ {
+  "ID": 47,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 150000,
+    "Total": 750000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "19-09-2025"
+  }
+ },
+ {
+  "ID": 48,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 150000,
+    "Total": 750000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "14-12-2021"
+  }
+ },
+ {
+  "ID": 49,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 275000,
+    "Total": 825000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "19-04-2024"
+  }
+ },
+ {
+  "ID": 50,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 9000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "15-07-2025"
+  }
+ },
+ {
+  "ID": 51,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 275000,
+    "Total": 550000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "18-04-2025"
+  }
+ },
+ {
+  "ID": 52,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 6000,
+    "Total": 12000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "19-04-2024"
+  }
+ },
+ {
+  "ID": 53,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 6000,
+    "Total": 6000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "19-08-2024"
+  }
+ },
+ {
+  "ID": 54,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 45000,
+    "Total": 180000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "15-09-2025"
+  }
+ },
+ {
+  "ID": 55,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 9000,
+    "Total": 27000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "14-02-2023"
+  }
+ },
+ {
+  "ID": 56,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 275000,
+    "Total": 275000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "09-10-2025"
+  }
+ },
+ {
+  "ID": 57,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 7500000,
+    "Total": 30000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "15-07-2024"
+  }
+ },
+ {
+  "ID": 58,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 9000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "01-03-2025"
+  }
+ },
+ {
+  "ID": 59,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 7500000,
+    "Total": 22500000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "25-03-2025"
+  }
+ },
+ {
+  "ID": 60,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 18000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "02-08-2022"
+  }
+ },
+ {
+  "ID": 61,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 6000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "09-10-2023"
+  }
+ },
+ {
+  "ID": 62,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 7500000,
+    "Total": 30000000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "24-10-2021"
+  }
+ },
+ {
+  "ID": 63,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 275000,
+    "Total": 1375000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "28-01-2022"
+  }
+ },
+ {
+  "ID": 64,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 45000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "07-03-2022"
+  }
+ },
+ {
+  "ID": 65,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 850000,
+    "Total": 850000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "08-08-2025"
+  }
+ },
+ {
+  "ID": 66,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 7500000,
+    "Total": 30000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "25-12-2023"
+  }
+ },
+ {
+  "ID": 67,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 430000,
+    "Total": 2150000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "08-04-2022"
+  }
+ },
+ {
+  "ID": 68,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 1200000,
+    "Total": 2400000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "15-11-2023"
+  }
+ },
+ {
+  "ID": 69,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 6000,
+    "Total": 12000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "05-10-2024"
+  }
+ },
+ {
+  "ID": 70,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 18000,
+    "Total": 54000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "19-01-2022"
+  }
+ },
+ {
+  "ID": 71,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 430000,
+    "Total": 1720000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "16-12-2024"
+  }
+ },
+ {
+  "ID": 72,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 6000,
+    "Total": 24000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "06-11-2025"
+  }
+ },
+ {
+  "ID": 73,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 1200000,
+    "Total": 6000000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "02-07-2025"
+  }
+ },
+ {
+  "ID": 74,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 275000,
+    "Total": 1375000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "22-05-2024"
+  }
+ },
+ {
+  "ID": 75,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 7500000,
+    "Total": 37500000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "25-02-2025"
+  }
+ },
+ {
+  "ID": 76,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 9000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "14-02-2021"
+  }
+ },
+ {
+  "ID": 77,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 1200000,
+    "Total": 4800000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "03-01-2021"
+  }
+ },
+ {
+  "ID": 78,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 6000,
+    "Total": 6000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "25-03-2023"
+  }
+ },
+ {
+  "ID": 79,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 45000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "06-08-2024"
+  }
+ },
+ {
+  "ID": 80,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 850000,
+    "Total": 2550000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "23-04-2023"
+  }
+ },
+ {
+  "ID": 81,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 18000,
+    "Total": 90000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "04-06-2022"
+  }
+ },
+ {
+  "ID": 82,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 150000,
+    "Total": 150000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "14-09-2025"
+  }
+ },
+ {
+  "ID": 83,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 6000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "24-11-2025"
+  }
+ },
+ {
+  "ID": 84,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 7500000,
+    "Total": 7500000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "03-02-2025"
+  }
+ },
+ {
+  "ID": 85,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 6000,
+    "Total": 6000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "21-05-2025"
+  }
+ },
+ {
+  "ID": 86,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 150000,
+    "Total": 150000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "09-11-2022"
+  }
+ },
+ {
+  "ID": 87,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 430000,
+    "Total": 860000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "16-04-2023"
+  }
+ },
+ {
+  "ID": 88,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 6000,
+    "Total": 6000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "21-01-2021"
+  }
+ },
+ {
+  "ID": 89,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 6000,
+    "Total": 24000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "15-04-2022"
+  }
+ },
+ {
+  "ID": 90,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 6000,
+    "Total": 30000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "24-11-2024"
+  }
+ },
+ {
+  "ID": 91,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 18000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "20-02-2023"
+  }
+ },
+ {
+  "ID": 92,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 275000,
+    "Total": 1375000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "09-07-2022"
+  }
+ },
+ {
+  "ID": 93,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 7500000,
+    "Total": 37500000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "19-06-2025"
+  }
+ },
+ {
+  "ID": 94,
+  "pelanggan": "Pelanggan Gilang",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 9000,
+    "Total": 9000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "20-10-2022"
+  }
+ },
+ {
+  "ID": 95,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 18000,
+    "Total": 54000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "11-12-2025"
+  }
+ },
+ {
+  "ID": 96,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 430000,
+    "Total": 2150000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "20-12-2022"
+  }
+ },
+ {
+  "ID": 97,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 7500000,
+    "Total": 15000000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "15-05-2024"
+  }
+ },
+ {
+  "ID": 98,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 45000,
+    "Total": 90000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "26-11-2022"
+  }
+ },
+ {
+  "ID": 99,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 430000,
+    "Total": 860000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "16-06-2023"
+  }
+ },
+ {
+  "ID": 100,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 9000,
+    "Total": 36000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "10-10-2023"
+  }
+ },
+ {
+  "ID": 101,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 150000,
+    "Total": 600000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "21-02-2025"
+  }
+ },
+ {
+  "ID": 102,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 1200000,
+    "Total": 6000000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "14-09-2024"
+  }
+ },
+ {
+  "ID": 103,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 9000,
+    "Total": 36000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "22-06-2022"
+  }
+ },
+ {
+  "ID": 104,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 275000,
+    "Total": 275000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "25-09-2022"
+  }
+ },
+ {
+  "ID": 105,
+  "pelanggan": "Pelanggan Indra",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 6000,
+    "Total": 30000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "27-01-2024"
+  }
+ },
+ {
+  "ID": 106,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Laptop 14 inci",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 7500000,
+    "Total": 37500000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "20-04-2022"
+  }
+ },
+ {
+  "ID": 107,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 9000,
+    "Total": 9000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "01-05-2025"
+  }
+ },
+ {
+  "ID": 108,
+  "pelanggan": "Pelanggan Fitri",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 9000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "17-08-2022"
+  }
+ },
+ {
+  "ID": 109,
+  "pelanggan": "Pelanggan Eko",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 1200000,
+    "Total": 4800000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "03-07-2025"
+  }
+ },
+ {
+  "ID": 110,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Teh celup",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 18000,
+    "Total": 90000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "17-10-2023"
+  }
+ },
+ {
+  "ID": 111,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 9000,
+    "Total": 27000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "17-12-2024"
+  }
+ },
+ {
+  "ID": 112,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Meja belajar",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 850000,
+    "Total": 1700000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "26-12-2021"
+  }
+ },
+ {
+  "ID": 113,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 5,
+    "harga_satuan": 6000,
+    "Total": 30000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "18-12-2025"
+  }
+ },
+ {
+  "ID": 114,
+  "pelanggan": "Pelanggan Citra",
+  "produk": {
+   "nama": "Pulpen gel",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 9000,
+    "Total": 18000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "03-06-2025"
+  }
+ },
+ {
+  "ID": 115,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Mouse nirkabel",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 150000,
+    "Total": 150000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "22-02-2022"
+  }
+ },
+ {
+  "ID": 116,
+  "pelanggan": "Pelanggan Budi",
+  "produk": {
+   "nama": "Rak buku",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 430000,
+    "Total": 860000
+   }
+  },
+  "Penjualan": {
+   "status": "Dibatalkan",
+   "Tanggal": "23-07-2025"
+  }
+ },
+ {
+  "ID": 117,
+  "pelanggan": "Pelanggan Andi",
+  "produk": {
+   "nama": "Kursi kerja",
+   "kategori": "Perabot",
+   "Harga": {
+    "Jumlah": 2,
+    "harga_satuan": 1200000,
+    "Total": 2400000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "21-12-2024"
+  }
+ },
+ {
+  "ID": 118,
+  "pelanggan": "Pelanggan Hana",
+  "produk": {
+   "nama": "Buku tulis",
+   "kategori": "Alat Tulis",
+   "Harga": {
+    "Jumlah": 4,
+    "harga_satuan": 6000,
+    "Total": 24000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "14-04-2023"
+  }
+ },
+ {
+  "ID": 119,
+  "pelanggan": "Pelanggan Dewi",
+  "produk": {
+   "nama": "Kopi bubuk",
+   "kategori": "Makanan",
+   "Harga": {
+    "Jumlah": 1,
+    "harga_satuan": 45000,
+    "Total": 45000
+   }
+  },
+  "Penjualan": {
+   "status": "Diproses",
+   "Tanggal": "12-01-2022"
+  }
+ },
+ {
+  "ID": 120,
+  "pelanggan": "Pelanggan Joko",
+  "produk": {
+   "nama": "Headset",
+   "kategori": "Elektronik",
+   "Harga": {
+    "Jumlah": 3,
+    "harga_satuan": 275000,
+    "Total": 825000
+   }
+  },
+  "Penjualan": {
+   "status": "Selesai",
+   "Tanggal": "28-10-2025"
+  }
+ }
+]
